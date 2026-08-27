@@ -5,3 +5,4 @@ engineered_loans.paraquet/
 *.csv
 *.parquet
 *.log
+.env
